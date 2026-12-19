@@ -1,0 +1,5 @@
+data/original/** -text
+data/working/** -text
+data/test_fixtures/** -text
+output/** text eol=lf
+validation/** text eol=lf

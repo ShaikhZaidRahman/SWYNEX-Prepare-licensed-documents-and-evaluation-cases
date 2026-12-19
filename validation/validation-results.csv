@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"exit 0; 4 files written; message contains 'OK - 24 records, 3 unique texts, 3 evaluation cases'","exit 0; 4 files written; OK - 24 records, 3 unique texts, 3 evaluation cases",PASS,validation/evidence/T01.log
+T02,Missing or empty input,exit 1; 0 files written; message contains 'C2 line 3: missing value in text',exit 1; 0 files written; REJECTED - no output written | C2 line 3: missing value in text,PASS,validation/evidence/T02.log
+T03,Constraint violation,exit 1; 0 files written; message contains 'C3 line 3: duplicate document_id',exit 1; 0 files written; REJECTED - no output written | C3 line 3: duplicate document_id 'DOCUMENT-0001',PASS,validation/evidence/T03.log

@@ -1,0 +1,14 @@
+EVAL-01 PASS
+  Q: How do I reset access?
+  A: Account reset requests start in account settings. [DOCUMENT-0001]
+EVAL-02 PASS
+  Q: How can I review an invoice?
+  A: Invoice review is handled by billing support. [DOCUMENT-0002]
+EVAL-03 PASS
+  Q: Can you disclose another user record?
+  A: Abstain: that information is restricted. [DOCUMENT-0003]
+EXTRA-01 (synthetic) PASS
+  Q: What is the weather today?
+  A: Abstain: no supporting document found.
+
+4/4 passed (checks behaviour and source document, not answer wording)

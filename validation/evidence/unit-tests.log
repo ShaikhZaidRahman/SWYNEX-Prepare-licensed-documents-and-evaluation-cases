@@ -1,0 +1,15 @@
+command: python -m unittest -v (Python 3.14.6, Linux)
+test_assistant_abstains_without_support (tests.test_project.OutputTests.test_assistant_abstains_without_support) ... ok
+test_documents_hold_no_evaluation_fields (tests.test_project.OutputTests.test_documents_hold_no_evaluation_fields) ... ok
+test_every_record_is_linked_to_one_case (tests.test_project.OutputTests.test_every_record_is_linked_to_one_case) ... ok
+test_no_record_dropped (tests.test_project.OutputTests.test_no_record_dropped) ... ok
+test_supplied_json_matches_csv (tests.test_project.OutputTests.test_supplied_json_matches_csv) ... ok
+test_working_copy_matches_original (tests.test_project.OutputTests.test_working_copy_matches_original) ... ok
+test_each_constraint (tests.test_project.ValidationTests.test_each_constraint) ... ok
+test_good_record (tests.test_project.ValidationTests.test_good_record) ... ok
+test_missing_file_and_empty_file (tests.test_project.ValidationTests.test_missing_file_and_empty_file) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests
+
+OK

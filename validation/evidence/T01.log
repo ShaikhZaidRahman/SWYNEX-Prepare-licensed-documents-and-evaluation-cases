@@ -1,0 +1,6 @@
+test: T01
+input: data/working/practice-data.csv
+exit code: 0
+files written: 4
+output:
+OK - 24 records, 3 unique texts, 3 evaluation cases

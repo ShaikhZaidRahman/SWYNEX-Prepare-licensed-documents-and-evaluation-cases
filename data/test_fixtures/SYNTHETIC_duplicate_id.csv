@@ -1,0 +1,3 @@
+document_id,section,text,question,expected_answer
+DOCUMENT-0001,Access,Account reset requests start in account settings.,How do I reset access?,Use account settings.
+DOCUMENT-0001,Billing,Invoice review is handled by billing support.,How can I review an invoice?,Contact billing support.

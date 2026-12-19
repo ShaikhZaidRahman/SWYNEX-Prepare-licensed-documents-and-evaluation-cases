@@ -1,0 +1,7 @@
+test: T02
+input: data/test_fixtures/SYNTHETIC_missing_value.csv
+exit code: 1
+files written: 0
+output:
+REJECTED - no output written
+  C2 line 3: missing value in text

@@ -1,0 +1,7 @@
+test: T03
+input: data/test_fixtures/SYNTHETIC_duplicate_id.csv
+exit code: 1
+files written: 0
+output:
+REJECTED - no output written
+  C3 line 3: duplicate document_id 'DOCUMENT-0001'
